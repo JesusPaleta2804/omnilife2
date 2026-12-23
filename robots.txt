@@ -1,0 +1,6 @@
+# robots.txt  ·  Permite que Google y otros buscadores rastreen todo el sitio.
+# Lo genera tools/build-pages.js con el dominio de config.js (siteUrl).
+User-agent: *
+Allow: /
+
+Sitemap: https://www.tudominio.com/sitemap.xml

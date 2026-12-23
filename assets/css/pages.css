@@ -1,0 +1,102 @@
+/* ==========================================================================
+   PÁGINAS INTERNAS  (productos/*.html, generadas por tools/build-pages.js)
+   --------------------------------------------------------------------------
+   La ficha reutiliza el diseño de la ventana de detalle (.pm en products.css);
+   aquí solo se adapta a página completa: tarjeta, migas, preguntas y cierre.
+   ========================================================================== */
+
+.subpage { padding-top: calc(var(--header-h) + 20px); background: linear-gradient(180deg, var(--lilac-50), var(--bg) 520px); }
+
+/* ---------- Migas de pan ---------- */
+.crumbs { padding-block: 10px 18px; font-size: .84rem; }
+.crumbs ol { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 0; }
+.crumbs li { display: inline-flex; align-items: center; color: var(--ink-3); }
+.crumbs li + li::before { content: '/'; margin-inline: 10px; color: var(--line-strong); }
+.crumbs a { color: var(--purple); font-weight: 700; text-decoration: none; }
+.crumbs a:hover { text-decoration: underline; }
+.crumbs [aria-current] { color: var(--ink-2); font-weight: 600; }
+
+/* ---------- Ficha del producto ---------- */
+.product-page__card {
+  overflow: hidden;
+  overflow: clip;            /* clip (no hidden) para que la foto se quede fija al bajar */
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--paper);
+  box-shadow: var(--shadow-2);
+}
+.product-page .pm__visual { top: calc(var(--header-h) + 16px); min-height: 620px; padding-top: 72px; background: none; }
+.product-page .pm { background: radial-gradient(34% 46% at 22% 40%, #fff, transparent), linear-gradient(90deg, #EFE4F9 0 44%, var(--paper) 44% 100%); }
+.product-page .pm[data-brand="seytu"] { background: radial-gradient(34% 46% at 22% 40%, #fff, transparent), linear-gradient(90deg, #FFE9CC 0 44%, var(--paper) 44% 100%); }
+.product-page .pm__stage { width: min(100%, 400px); }
+.product-page .pm__info { padding: 52px clamp(24px, 4vw, 56px) 44px; }
+.product-page .pm__title { padding-right: 0; font-size: clamp(2rem, 3.6vw, 3rem); }
+.product-page .pm__links { justify-content: flex-start; }
+
+/* ---------- Preguntas del producto ---------- */
+.pfaq { background: transparent; }
+.pfaq__grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(24px, 5vw, 64px); align-items: start; }
+.pfaq .section__title { font-size: clamp(1.7rem, 3vw, 2.4rem); }
+.pfaq__wa { margin-top: 26px; }
+.pfaq .faq__list { max-width: none; margin: 0; }
+
+/* ---------- Cierre: seguir comprando ---------- */
+.pcta { padding-block: clamp(40px, 6vw, 64px); background: var(--night); color: #fff; }
+.pcta__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px; }
+.pcta__text { max-width: 560px; font-size: 1.1rem; color: rgba(255, 255, 255, .84); }
+.pcta__text strong { display: block; font-family: var(--font-display); font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 600; color: #fff; }
+.pcta__actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* ---------- Catálogo completo (productos/index.html) ---------- */
+.plist__hero { padding-block: 8px 12px; }
+.plist__hero .section__title { margin-top: 0; }
+.plist__hero .section__lead { max-width: 720px; }
+.plist__jump ul { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+.plist__jump a {
+  display: inline-block;
+  padding: 7px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--purple);
+  font-size: .86rem; font-weight: 700;
+  text-decoration: none;
+  transition: background .2s, color .2s;
+}
+.plist__jump a:hover { background: var(--purple); color: #fff; }
+.plist { padding-top: 24px; }
+.plist__cat { display: flex; align-items: baseline; gap: 10px; margin: 36px 0 16px; font-size: 1.4rem; color: var(--ink); scroll-margin-top: calc(var(--header-h) + 20px); }
+.plist__cat small { font-family: var(--font-body); font-size: .8rem; font-weight: 700; color: var(--ink-3); }
+.plist__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 14px; }
+.plink {
+  display: grid; gap: 4px;
+  height: 100%;
+  padding: 12px 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: var(--paper);
+  text-decoration: none;
+  transition: border-color .2s, box-shadow .3s, transform .3s var(--ease);
+}
+.plink:hover { border-color: var(--orange); box-shadow: var(--shadow-1); transform: translateY(-3px); }
+.plink__img { display: block; margin-bottom: 6px; padding: 8px 18px 0; border-radius: 14px; background: var(--lilac-50); }
+.plink__name { font-weight: 700; line-height: 1.25; color: var(--purple); }
+.plink__meta { font-size: .78rem; color: var(--ink-3); }
+.plink__price { font-family: var(--font-display); font-size: 1.15rem; font-weight: 600; color: var(--orange-dark); }
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 760px) {
+  .product-page__card { margin-inline: calc(var(--gutter) * -1); border-radius: 0; border-inline: 0; }
+  .product-page .pm, .product-page .pm[data-brand="seytu"] { background: var(--paper); }
+  .product-page .pm__visual { position: relative; top: 0; min-height: 0; padding-top: 40px; background: radial-gradient(circle at 50% 30%, #fff 0, #EFE4F9 80%); }
+  .product-page .pm[data-brand="seytu"] .pm__visual { background: radial-gradient(circle at 50% 30%, #fff 0, #FFE9CC 80%); }
+  .crumbs { font-size: .78rem; }
+  .product-page .pm__stage { width: min(70%, 300px); }
+  .product-page .pm__info { padding: 26px 20px 36px; }
+  .pfaq__grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .plist__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .plink__img { padding-inline: 10px; }
+  .pcta__actions .btn { flex: 1 1 100%; }
+}

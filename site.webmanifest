@@ -1,0 +1,15 @@
+{
+  "name": "Vida Plena Puebla · Omnilife y Seytú",
+  "short_name": "Vida Plena",
+  "description": "Productos Omnilife y Seytú en Puebla con 15% de descuento. Pedidos por WhatsApp.",
+  "lang": "es-MX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2A0344",
+  "theme_color": "#2A0344",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

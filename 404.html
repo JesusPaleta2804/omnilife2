@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Página no encontrada | Vida Plena Puebla</title>
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#2A0344">
+  <link rel="icon" href="/assets/img/favicon-48.png" type="image/png" sizes="48x48">
+
+  <!-- Rutas con "/" inicial para que funcione en cualquier dirección que no exista.
+       Si publicas el sitio dentro de una subcarpeta, agrega el nombre de la carpeta. -->
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <style>
+    .nf {
+      min-height: 100vh; min-height: 100dvh;
+      display: grid; place-items: center;
+      padding: 32px var(--gutter, 20px);
+      text-align: center;
+      color: #fff;
+      background:
+        radial-gradient(700px 420px at 85% 0%, rgba(160, 102, 232, .45), transparent 60%),
+        radial-gradient(560px 380px at 10% 100%, rgba(238, 142, 3, .35), transparent 60%),
+        linear-gradient(160deg, #170026, #2A0344 55%, #4B1B72);
+    }
+    .nf__box { display: grid; justify-items: center; gap: 18px; max-width: 560px; }
+    .nf__logo { width: 96px; height: 96px; border-radius: 50%; box-shadow: 0 0 0 3px rgba(255, 255, 255, .18), 0 18px 40px rgba(0, 0, 0, .4); }
+    .nf__code { font-family: var(--font-display); font-size: clamp(5rem, 22vw, 9rem); font-weight: 700; line-height: .9; color: var(--orange-light); text-shadow: 0 10px 40px rgba(238, 142, 3, .4); }
+    .nf h1 { font-size: clamp(1.6rem, 5vw, 2.3rem); }
+    .nf p { color: rgba(255, 255, 255, .8); }
+    .nf__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <main class="nf">
+    <div class="nf__box">
+      <img class="nf__logo" src="/assets/img/logo-omnilife.png" alt="Omnilife" width="96" height="96">
+      <div class="nf__code" aria-hidden="true">404</div>
+      <h1>Esta página no existe</h1>
+      <p>Puede que el enlace esté incompleto o que el producto ya no esté disponible. Regresa al catálogo o escríbenos por WhatsApp y te ayudamos.</p>
+      <div class="nf__actions">
+        <a class="btn btn--accent btn--lg" href="/">Ir al catálogo</a>
+        <a class="btn btn--wa btn--lg" href="https://wa.me/522227240173?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20de%20sus%20productos%20Omnilife%20y%20Sey%C3%BA." target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
